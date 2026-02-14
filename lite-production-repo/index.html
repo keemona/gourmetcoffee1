@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Coffee - Premium Brewing Experience</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Component Styles -->
+    <link rel="stylesheet" href="components/hero/hero.css">
+    <link rel="stylesheet" href="components/drinks/drinks.css">
+    <link rel="stylesheet" href="components/about/about.css">
+    <link rel="stylesheet" href="components/social-proof/social-proof.css">
+    <link rel="stylesheet" href="components/menu/menu.css">
+    <link rel="stylesheet" href="components/contact/contact.css">
+</head>
+
+<body data-theme="light">
+    <!-- Header -->
+    <header class="main-header glass sticky">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?q=80&w=100&auto=format&fit=crop"
+                    alt="Logo Icon" class="logo-img"
+                    style="width: 30px; height: 30px; margin-right: 10px; vertical-align: middle;">
+                <span class="logo-text"><span class="logo-part">GOURMET</span><span
+                        class="logo-part accent">COFFEE</span></span>
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#drinks">Signature</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="mobile-menu-toggle" class="btn-mobile-nav" aria-label="Toggle Menu">
+                    <span class="hamburger"></span>
+                </button>
+                <button id="theme-toggle" class="btn-theme" aria-label="Toggle Theme">
+                    <span class="mode-icon">🌙</span>
+                </button>
+                <a href="#menu" class="btn btn-primary btn-sm btn-order-cta">Order Online</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <div class="hero-sequence-container">
+            <section class="hero" id="hero">
+                <canvas class="hero-canvas"></canvas>
+                <div class="hero-overlay"
+                    style="background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3));"></div>
+                <div class="container hero-content">
+                    <div class="hero-main-title">
+                        <h1 class="reveal">
+                            <span class="line">Art of</span>
+                            <span class="line-alt">Brewing</span>
+                        </h1>
+                        <div class="floating-bean animate-float"
+                            style="top: 10%; right: 20%; transform: rotate(45deg);">
+                        </div>
+                        <div class="floating-bean animate-float"
+                            style="bottom: 15%; left: 10%; animation-delay: 2s; width: 30px; height: 30px;"></div>
+                        <div class="decal-circular animate-float reveal" style="top: -20px; right: 0;">
+                            <span>Est.</span>
+                            <span class="year">2026</span>
+                        </div>
+                    </div>
+                    <div class="hero-details">
+                        <p class="reveal delay-1">Small-batch coffee, roasted with passion, served with ritual.</p>
+                        <div class="hero-actions reveal delay-2">
+                            <a href="#menu" class="btn-circular">
+                                <span class="text">Discover More</span>
+                                <svg viewBox="0 0 100 100">
+                                    <path d="M20,50 L80,50 M60,30 L80,50 L60,70" fill="none" stroke="currentColor"
+                                        stroke-width="2" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Drinks Section -->
+        <section class="drinks" id="drinks" style="background-color: var(--bg-section-drinks);">
+            <div class="container">
+                <div class="bento-grid">
+                    <div class="floating-bean animate-float"
+                        style="top: 50%; left: -50px; opacity: 0.4; width: 60px; height: 60px;"></div>
+                    <div class="bento-item item-header reveal">
+                        <span class="eyebrow">Signature Collections</span>
+                        <h2>Crafted <br> <span class="accent">with Heart</span></h2>
+                        <p>Every cup is a masterpiece of precision and flavor.</p>
+                    </div>
+                    <div class="bento-item item-large reveal delay-1 hover-lift">
+                        <div class="item-visual">
+                            <img src="https://images.unsplash.com/photo-1541167760496-162955ed8a9f?q=80&w=1200&auto=format&fit=crop"
+                                alt="Smoked Vanilla Latte">
+                            <div class="item-overlay">
+                                <span class="category">Best Seller</span>
+                                <h3>Smoked Vanilla Latte</h3>
+                                <span class="price">$6.50</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-item item-medium reveal delay-2 hover-lift">
+                        <div class="item-visual">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=800&auto=format&fit=crop"
+                                alt="Honey Lavender Breve">
+                            <div class="item-overlay">
+                                <h3>Honey Lavender</h3>
+                                <span class="price">$7.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-item item-small reveal delay-3 hover-lift">
+                        <div class="item-visual">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=800&auto=format&fit=crop"
+                                alt="Maple Pecan Cold Brew">
+                            <div class="item-overlay">
+                                <h3>Maple Pecan</h3>
+                                <span class="price">$6.25</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about" style="background-color: var(--bg-section-about);">
+            <div class="container container-large">
+                <div class="about-asymmetric">
+                    <div class="about-image-side reveal">
+                        <div class="image-mask">
+                            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d744264?q=80&w=1200&auto=format&fit=crop"
+                                alt="Artisanal Coffee Roasting">
+                        </div>
+                        <div class="about-accent-image reveal delay-1"
+                            style="position: absolute; bottom: -30px; left: -30px; width: 120px; height: 120px; border-radius: 20px; overflow: hidden; border: 5px solid var(--bg-color); z-index: 5;">
+                            <img src="https://images.unsplash.com/photo-1497933322477-e9946c1ac432?q=80&w=300&auto=format&fit=crop"
+                                alt="Coffee Brewing Macro" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="floating-stat animate-float">
+                            <span class="number">12</span>
+                            <span class="label">Years of <br> Craft</span>
+                        </div>
+                    </div>
+                    <div class="about-content-side">
+                        <span class="eyebrow reveal">Our Philosophy</span>
+                        <h2 class="reveal">Beyond the <br> <span class="accent">Ritual</span></h2>
+                        <div class="text-block reveal delay-1">
+                            <p class="lead">We believe coffee is more than a beverage; it's a connection to the
+                                high-altitude cloud forests and the hands that harvest the beans.</p>
+                            <p>Every small-batch roast is a precise dance of temperature and timing, bringing out the
+                                unique terroir of every single bean.</p>
+                        </div>
+                        <div class="about-footer reveal delay-2">
+                            <a href="#menu" class="btn-underline">Explore Our Story</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof -->
+        <section class="social-proof" id="reviews" style="background-color: var(--bg-section-reviews);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal">What Our <span class="accent">Community</span> Says</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal hover-lift">
+                        <div class="testimonial-content">
+                            <p>"The best coffee I've had in the city. The Smoked Vanilla Latte is a revelation."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop"
+                                alt="Sarah Miller">
+                            <div><strong>Sarah Miller</strong><span>Coffee Enthusiast</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal delay-1 hover-lift">
+                        <div class="testimonial-content">
+                            <p>"I love their commitment to ethical sourcing. Quality in every sip."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop"
+                                alt="James Wilson">
+                            <div><strong>James Wilson</strong><span>Frequent Visitor</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-section" id="menu" style="background-color: var(--bg-section-menu);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal">Our Seasonal <span class="accent">Menu</span></h2>
+                </div>
+                <div class="menu-container reveal delay-1">
+                    <div class="menu-grid">
+                        <div class="menu-category-card hover-lift">
+                            <img src="assets/img/generated/cinematic_coffee_pour_1_1770834903059.png"
+                                alt="Specialty Coffee">
+                            <div class="category-label">
+                                <h3>Coffee</h3>
+                                <div class="menu-item-row">
+                                    <div class="item-thumb"><img
+                                            src="assets/img/generated/cinematic_coffee_pour_2_1770834861232.png"
+                                            alt="Espresso"></div>
+                                    <div class="item-details">
+                                        <h4>Espresso</h4><span class="item-price">$3.50</span>
+                                    </div>
+                                </div>
+                                <div class="menu-item-row">
+                                    <div class="item-thumb"><img
+                                            src="assets/img/generated/cinematic_coffee_pour_3_1770834879689.png"
+                                            alt="Flat White"></div>
+                                    <div class="item-details">
+                                        <h4>Flat White</h4><span class="item-price">$5.25</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-category-card hover-lift">
+                            <img src="assets/img/generated/cinematic_coffee_wide_2_1770834920233.png"
+                                alt="Artisanal Teas">
+                            <div class="category-label">
+                                <h3>Tea & Others</h3>
+                                <div class="menu-item-row">
+                                    <div class="item-thumb"><img
+                                            src="https://images.unsplash.com/photo-1563911191333-dc9396f018e6?q=80&w=100&auto=format&fit=crop"
+                                            alt="Matcha"></div>
+                                    <div class="item-details">
+                                        <h4>Uji Matcha</h4><span class="item-price">$6.00</span>
+                                    </div>
+                                </div>
+                                <div class="menu-item-row">
+                                    <div class="item-thumb"><img
+                                            src="https://images.unsplash.com/photo-1594631252845-29fc4586d517?q=80&w=100&auto=format&fit=crop"
+                                            alt="Chai"></div>
+                                    <div class="item-details">
+                                        <h4>Artisan Chai</h4><span class="item-price">$5.50</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-category-card hover-lift">
+                            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop"
+                                alt="Fresh Pastries">
+                            <div class="category-label">
+                                <h3>Pastries</h3>
+                                <div class="menu-item-row">
+                                    <div class="item-thumb"><img
+                                            src="https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?q=80&w=100&auto=format&fit=crop"
+                                            alt="Croissant"></div>
+                                    <div class="item-details">
+                                        <h4>Butter Croissant</h4><span class="item-price">$4.25</span>
+                                    </div>
+                                </div>
+                                <div class="menu-item-row">
+                                    <div class="item-thumb"><img
+                                            src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?q=80&w=100&auto=format&fit=crop"
+                                            alt="Pain au Chocolat"></div>
+                                    <div class="item-details">
+                                        <h4>Pain au Chocolat</h4><span class="item-price">$4.75</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact" style="background-color: var(--bg-section-contact);">
+            <div class="container contact-grid">
+                <div class="contact-info reveal">
+                    <h2>Find Us in the <span class="accent">Heart</span></h2>
+                    <div class="contact-visual hover-lift"
+                        style="margin: 2rem 0; border-radius: 20px; overflow: hidden; height: 300px;">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop"
+                            alt="Our Storefront" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="info-items">
+                        <p>39 Brooklyn Street, Covington, VA</p>
+                        <p>hello@gourmetcoffee.com</p>
+                    </div>
+                </div>
+                <div class="contact-form-container reveal delay-1">
+                    <form class="contact-form glass">
+                        <h3>Drop us a Line</h3>
+                        <input type="text" placeholder="Name" required
+                            style="margin-bottom:1rem; width:100%; padding:1rem; border-radius:10px; border:1px solid var(--border-color); background: var(--bg-alt); color: var(--text-body);">
+                        <input type="email" placeholder="Email" required
+                            style="margin-bottom:1rem; width:100%; padding:1rem; border-radius:10px; border:1px solid var(--border-color); background: var(--bg-alt); color: var(--text-body);">
+                        <button type="submit" class="btn btn-primary" style="width:100%;">Send</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer section-dark" style="background-color: var(--bg-section-footer);">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo">
+                    <span class="logo-text"><span class="logo-part">GOURMET</span><span
+                            class="logo-part accent">COFFEE</span></span>
+                </a>
+                <p class="brand-ethos">Small-batch roasting, ritualistic brewing, and ethical sourcing in every single
+                    cup.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Instagram">IG</a>
+                    <a href="#" class="social-icon" aria-label="Twitter">TW</a>
+                    <a href="#" class="social-icon" aria-label="Facebook">FB</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="#drinks">Signature Drinks</a></li>
+                    <li><a href="#menu">Order Online</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Experience</h4>
+                <ul class="footer-links">
+                    <li><a href="#contact">Find Us</a></li>
+                    <li><a href="#hero">The Ritual</a></li>
+                    <li><a href="#reviews">Community</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col newsletter-col">
+                <h4>Newsletter</h4>
+                <p>Join the ritual for early access to seasonal roasts.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email" required class="newsletter-input glass">
+                    <button type="submit" class="btn-submit">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Gourmet Coffee Roasters. Cultivating connection through craft.</p>
+            <div class="footer-meta">
+                <a href="#edit" id="design-mode-toggle" class="design-link">Design Mode</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="pattern-overlay"></div>
+
+    <!-- Scripts -->
+    <script>
+        // Theme Toggle Logic
+        const themeBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+
+        const updateTheme = (theme) => {
+            body.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+            const icon = document.querySelector('.mode-icon');
+            if (icon) icon.textContent = theme === 'light' ? '🌙' : '☀️';
+        };
+
+        if (themeBtn) {
+            themeBtn.addEventListener('click', () => {
+                const current = body.getAttribute('data-theme');
+                updateTheme(current === 'light' ? 'dark' : 'light');
+                // Reload design overrides for the new theme
+                if (typeof initOverrides === 'function') initOverrides();
+                // If design mode is active, refresh the panel/editing state
+                if (body.classList.contains('design-mode')) {
+                    if (typeof activateDesignMode === 'function') activateDesignMode();
+                    // Update label if panel is already open
+                    const label = document.getElementById('design-theme-label');
+                    if (label) label.textContent = `${body.getAttribute('data-theme')} mode active`;
+                }
+            });
+        }
+
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        updateTheme(savedTheme);
+
+        // Mobile Menu Toggle
+        const mobileToggle = document.getElementById('mobile-menu-toggle');
+        const mainNav = document.querySelector('.main-nav');
+
+        if (mobileToggle) {
+            mobileToggle.addEventListener('click', () => {
+                mobileToggle.classList.toggle('active');
+                mainNav.classList.toggle('active');
+                body.classList.toggle('nav-open');
+            });
+        }
+
+        // Close menu on link click
+        document.querySelectorAll('.main-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileToggle.classList.remove('active');
+                mainNav.classList.remove('active');
+                body.classList.remove('nav-open');
+            });
+        });
+
+        // Reveal on Scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('reveal-visible');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal, section').forEach(el => observer.observe(el));
+
+        // Scroll Sequence Logic
+        const canvas = document.querySelector('.hero-canvas');
+        const context = canvas.getContext('2d');
+        const frameCount = 200;
+        const currentFrame = index => (
+            `components/hero/cup of coffee in/cup of coffee in/ezgif-frame-${index.toString().padStart(3, '0')}.jpg`
+        );
+
+        const images = [];
+        const coffeeSequence = {
+            frame: 0
+        };
+
+        const preloadImages = () => {
+            let loadedCount = 0;
+            for (let i = 1; i <= frameCount; i++) {
+                const img = new Image();
+                img.src = currentFrame(i);
+                img.onload = () => {
+                    loadedCount++;
+                    if (i === 1) render(); // Show first frame immediately
+                    if (loadedCount === frameCount) {
+                        console.log("All 200 frames loaded successfully.");
+                    }
+                };
+                img.onerror = () => {
+                    console.error("Failed to load frame:", i, currentFrame(i));
+                };
+                images.push(img);
+            }
+        };
+
+        function render() {
+            if (!canvas || !context) return;
+            const img = images[coffeeSequence.frame];
+            if (!img || !img.complete) return;
+
+            // Maintain Aspect Ratio and Cover
+            const canvasAspect = canvas.width / canvas.height;
+            const imgAspect = img.width / img.height;
+            let drawWidth, drawHeight, offsetX, offsetY;
+
+            if (canvasAspect > imgAspect) {
+                drawWidth = canvas.width;
+                drawHeight = canvas.width / imgAspect;
+                offsetX = 0;
+                offsetY = (canvas.height - drawHeight) / 2;
+            } else {
+                drawHeight = canvas.height;
+                drawWidth = canvas.height * imgAspect;
+                offsetX = (canvas.width - drawWidth) / 2;
+                offsetY = 0;
+            }
+
+            context.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
+        }
+
+        preloadImages();
+
+        const updateCanvasSize = () => {
+            canvas.width = window.innerWidth;
+            canvas.height = document.querySelector('.hero').clientHeight;
+            render();
+        };
+
+        window.addEventListener('resize', updateCanvasSize);
+        updateCanvasSize();
+        preloadImages();
+
+        // Parallax Effects on Scroll
+        let lastScrollTop = 0;
+        const header = document.querySelector('.main-header');
+        const scrollThreshold = 10;
+
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+
+            // Smart Header Auto-Hide
+            if (Math.abs(lastScrollTop - scrolled) > scrollThreshold) {
+                if (scrolled > lastScrollTop && scrolled > 100) {
+                    header.classList.add('nav-up');
+                } else {
+                    header.classList.remove('nav-up');
+                }
+                lastScrollTop = scrolled;
+            }
+
+            const heroContainer = document.querySelector('.hero-sequence-container');
+            if (heroContainer) {
+                const containerTop = heroContainer.offsetTop;
+                const containerHeight = heroContainer.offsetHeight - window.innerHeight;
+                const relativeScroll = scrolled - containerTop;
+
+                // Map relative scroll within the pinned container to frame index
+                const scrollFraction = Math.max(0, Math.min(relativeScroll / containerHeight, 1));
+                const frameIndex = Math.min(
+                    frameCount - 1,
+                    Math.floor(scrollFraction * frameCount)
+                );
+
+                coffeeSequence.frame = frameIndex;
+                requestAnimationFrame(render);
+
+                // Fade out hero content synchronized with sequence
+                const content = document.querySelector('.hero-content');
+                if (content) {
+                    // Start fading after 10% progress, reach 0 opacity at 80% progress
+                    const fadeStart = 0.1;
+                    const fadeEnd = 0.8;
+                    const fadeFraction = Math.max(0, Math.min((scrollFraction - fadeStart) / (fadeEnd - fadeStart), 1));
+
+                    content.style.opacity = 1 - fadeFraction;
+                    content.style.transform = `translateY(${fadeFraction * -50}px)`;
+                }
+            }
+
+            // Decal Parallax
+            const decals = document.querySelectorAll('.animate-float');
+            decals.forEach(decal => {
+                decal.style.transform = `translateY(${scrolled * 0.2}px)`;
+            });
+        });
+
+        // Cursor Parallax (Combined with Scroll)
+        document.addEventListener('mousemove', (e) => {
+            const x = (e.clientX - window.innerWidth / 2) / 100;
+            const y = (e.clientY - window.innerHeight / 2) / 100;
+            const container = document.querySelector('.hero-content');
+            if (container) {
+                container.style.transform = `translate(${x}px, ${y}px)`;
+            }
+        });
+
+        // Bespoke Design Mode Logic
+        const activateDesignMode = () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const isEditMode = urlParams.get('edit') === 'true' || window.location.hash === '#edit';
+
+            if (isEditMode) {
+                document.body.classList.add('design-mode');
+
+                // Add visual indicator if it doesn't already exist
+                if (!document.querySelector('.edit-mode-indicator')) {
+                    const indicator = document.createElement('div');
+                    indicator.className = 'edit-mode-indicator';
+                    indicator.innerHTML = '<span>DESIGN MODE ACTIVE</span>';
+                    document.body.appendChild(indicator);
+                }
+
+                // Add Floating Design Panel if it doesn't already exist
+                if (!document.querySelector('.design-panel')) {
+                    const panel = document.createElement('div');
+                    panel.className = 'design-panel';
+                    panel.innerHTML = `
+                        <div class="design-panel-header">
+                            <div>
+                                <h4 style="margin: 0; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-accent);">Design Pro</h4>
+                                <small id="design-theme-label" style="color: rgba(255,255,255,0.6); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.65rem;"></small>
+                            </div>
+                            <button id="close-design" aria-label="Close" style="background: rgba(255,255,255,0.1); border: none; color: white; width: 30px; height: 30px; border-radius: 50%; cursor: pointer;">&times;</button>
+                        </div>
+                        <div class="design-tabs" style="display: flex; gap: 10px; margin-bottom: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">
+                            <span class="design-tab active" data-tab="colors" style="font-size: 0.7rem; font-weight: 800; cursor: pointer; opacity: 1; color: var(--color-accent);">COLORS</span>
+                            <span class="design-tab" data-tab="sections" style="font-size: 0.7rem; font-weight: 800; cursor: pointer; opacity: 0.5;">SECTIONS</span>
+                            <span class="design-tab" data-tab="spacing" style="font-size: 0.7rem; font-weight: 800; cursor: pointer; opacity: 0.5;">SPACING</span>
+                            <span class="design-tab" data-tab="images" style="font-size: 0.7rem; font-weight: 800; cursor: pointer; opacity: 0.5;">IMAGES</span>
+                        </div>
+                        <div id="design-tab-content">
+                            <div class="control-group">
+                                <label>Global Colors</label>
+                                <div class="picker-row">
+                                    <div class="picker-item">
+                                        <input type="color" id="picker-bg" title="Background">
+                                        <span>BG</span>
+                                    </div>
+                                    <div class="picker-item">
+                                        <input type="color" id="picker-accent" title="Accent">
+                                        <span>ACCENT</span>
+                                    </div>
+                                    <div class="picker-item">
+                                        <input type="color" id="picker-hero-overlay" title="Hero Overlay">
+                                        <span>HERO</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="control-group">
+                                <label>Header Theme</label>
+                                <div class="picker-row">
+                                    <div class="picker-item">
+                                        <input type="color" id="picker-header-bg" title="Header BG">
+                                        <span>NAV BG</span>
+                                    </div>
+                                    <div class="picker-item">
+                                        <input type="color" id="picker-header-text" title="Header Text">
+                                        <span>NAV TXT</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="control-group">
+                                <label>Typography</label>
+                                <div class="picker-row">
+                                    <div class="picker-item">
+                                        <input type="color" id="picker-heading" title="Headings">
+                                        <span>Title</span>
+                                    </div>
+                                    <div class="picker-item">
+                                        <input type="color" id="picker-body" title="Body Text">
+                                        <span>Body</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="selected-text-group" class="selected-element-group" style="display: none; background: rgba(255,255,255,0.05); padding: 1.5rem; border-radius: 15px; border: 1px solid rgba(255,255,255,0.1); margin: 1rem 0; flex-direction: column; gap: 1rem;">
+                            <label style="color: var(--color-accent); font-size: 0.7rem; font-weight: 800; letter-spacing: 1px;">SELECTED ELEMENT</label>
+                            <div class="picker-row">
+                                <div class="picker-item" id="item-selected-text">
+                                    <input type="color" id="picker-selected-text" title="Text Color">
+                                    <span>COLOR</span>
+                                </div>
+                                <div class="picker-item" id="item-selected-hover">
+                                    <input type="color" id="picker-selected-hover" title="Hover Color">
+                                    <span>HOVER</span>
+                                </div>
+                                <div class="picker-item" id="item-section-bg">
+                                    <input type="color" id="picker-section-bg" title="Section BG">
+                                    <span>SECTION</span>
+                                </div>
+                                <div class="picker-item" id="item-section-hover" style="display: none;">
+                                    <input type="color" id="picker-section-hover-local" title="Section Hover">
+                                    <span>GLOW</span>
+                                </div>
+                            </div>
+                            <div id="section-glow-adjustment" style="display: none; width: 100%;">
+                                <div style="display: flex; justify-content: space-between; font-size: 0.6rem; margin-bottom: 5px; color: rgba(255,255,255,0.6);">
+                                    <span>HOVER INTENSITY</span>
+                                    <span id="label-section-glow">15%</span>
+                                </div>
+                                <input type="range" id="slider-section-glow" min="0" max="100" value="15" style="width: 100%;">
+                            </div>
+                        </div>
+                        <div class="panel-footer">
+                            <button id="reset-design" class="btn-design-secondary">RESET ALL</button>
+                            <button id="save-design" class="btn-design-primary">FINISH DESIGN</button>
+                        </div>
+                        <div class="control-group design-info">
+                            <p>Adjust colors and click any text or image to edit.</p>
+                        </div>
+                    `;
+                    document.body.appendChild(panel);
+
+                    const updateDesignLabels = () => {
+                        const theme = body.getAttribute('data-theme') || 'light';
+                        const label = document.getElementById('design-theme-label');
+                        if (label) label.textContent = `${theme.toUpperCase()} MODE ACTIVE`;
+                    };
+                    updateDesignLabels();
+
+                    // Tab switching logic
+                    document.querySelectorAll('.design-tab').forEach(tab => {
+                        tab.addEventListener('click', () => {
+                            document.querySelectorAll('.design-tab').forEach(t => {
+                                t.classList.remove('active');
+                                t.style.opacity = '0.5';
+                                t.style.color = 'white';
+                            });
+                            tab.classList.add('active');
+                            tab.style.opacity = '1';
+                            tab.style.color = 'var(--color-accent)';
+
+                            const target = tab.dataset.tab;
+                            const content = document.getElementById('design-tab-content');
+                            if (target === 'colors') {
+                                content.innerHTML = `
+                                    <div class="control-group">
+                                        <label>Global Colors</label>
+                                        <div class="picker-row">
+                                            <div class="picker-item"><input type="color" id="picker-bg" title="Background"><span>BG</span></div>
+                                            <div class="picker-item"><input type="color" id="picker-accent" title="Accent"><span>ACCENT</span></div>
+                                            <div class="picker-item"><input type="color" id="picker-hero-overlay" title="Hero Overlay"><span>HERO</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="control-group">
+                                        <label>Typography & Interaction</label>
+                                        <div class="picker-row">
+                                            <div class="picker-item"><input type="color" id="picker-heading" title="Headings"><span>Title</span></div>
+                                            <div class="picker-item"><input type="color" id="picker-body" title="Body Text"><span>Body</span></div>
+                                            <div class="picker-item"><input type="color" id="picker-section-hover" title="Hover Color"><span>Color</span></div>
+                                        </div>
+                                        <div style="margin-top: 10px;">
+                                            <div style="display: flex; justify-content: space-between; font-size: 0.65rem; margin-bottom: 5px;">
+                                                <span>Hover Intensity</span>
+                                                <span id="label-hover-opacity">15%</span>
+                                            </div>
+                                            <input type="range" id="slider-hover-opacity" min="0" max="100" value="15" style="width: 100%;">
+                                        </div>
+                                    </div>
+                                `;
+                                // Re-bind color pickers (omitted for brevity in this replacement, but should be handled)
+                                initColorPickers();
+                            } else if (target === 'sections') {
+                                content.innerHTML = `
+                                    <div class="control-group">
+                                        <label>Active Sections</label>
+                                        <div style="display: flex; flex-direction: column; gap: 8px;">
+                                            <div class="picker-row" style="justify-content: space-between;">
+                                                <span>Hero Cup</span>
+                                                <input type="checkbox" checked disabled>
+                                            </div>
+                                            <div class="picker-row" style="justify-content: space-between;">
+                                                <span>Our Story</span>
+                                                <input type="color" id="picker-section-about">
+                                            </div>
+                                            <div class="picker-row" style="justify-content: space-between;">
+                                                <span>Menu</span>
+                                                <input type="color" id="picker-section-menu">
+                                            </div>
+                                            <div class="picker-row" style="justify-content: space-between;">
+                                                <span>Contact</span>
+                                                <input type="color" id="picker-section-contact">
+                                            </div>
+                                        </div>
+                                    </div>
+                                `;
+                                initSectionPickers();
+                            } else if (target === 'images') {
+                                const editableImages = document.querySelectorAll('img:not(.logo-img)');
+
+                                // Calculate approximate storage usage
+                                let totalStorage = 0;
+                                for (let i = 0; i < localStorage.length; i++) {
+                                    totalStorage += localStorage.getItem(localStorage.key(i)).length * 2; // bytes (approx)
+                                }
+                                const usageMB = (totalStorage / (1024 * 1024)).toFixed(2);
+
+                                content.innerHTML = `
+                                    <div class="control-group">
+                                        <label>Storage Management</label>
+                                        <div style="background: rgba(255,255,255,0.05); padding: 10px; border-radius: 8px; margin-bottom: 1rem;">
+                                            <div style="display: flex; justify-content: space-between; font-size: 0.65rem; margin-bottom: 5px;">
+                                                <span>Usage</span>
+                                                <span style="color: ${usageMB > 4 ? '#ff4444' : 'var(--color-accent)'}">${usageMB}MB / 5.00MB</span>
+                                            </div>
+                                            <div style="height: 4px; background: rgba(255,255,255,0.1); border-radius: 2px; overflow: hidden;">
+                                                <div style="height: 100%; width: ${Math.min((usageMB / 5) * 100, 100)}%; background: var(--color-accent); transition: width 0.3s;"></div>
+                                            </div>
+                                        </div>
+                                        <button id="reset-images" class="btn-design-secondary" style="width: 100%; font-size: 0.65rem; padding: 10px; color: #ff4444; border-color: #ff4444;">CLEAR ALL SAVED IMAGES</button>
+                                    </div>
+                                    
+                                    <div class="control-group">
+                                        <label>Media Library (${editableImages.length})</label>
+                                        <div id="media-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; max-height: 200px; overflow-y: auto; padding-right: 5px;">
+                                            <!-- Thumbnails will be injected here -->
+                                        </div>
+                                    </div>
+                                `;
+
+                                const grid = document.getElementById('media-grid');
+                                editableImages.forEach((img, idx) => {
+                                    const thumb = document.createElement('div');
+                                    thumb.className = 'thumb-item';
+                                    thumb.style.cssText = 'aspect-ratio: 1; background: #000; border-radius: 4px; overflow: hidden; cursor: pointer; border: 1px solid rgba(255,255,255,0.1); transition: all 0.2s;';
+                                    thumb.innerHTML = `<img src="${img.src}" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">`;
+
+                                    thumb.onclick = () => {
+                                        img.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                                        img.click(); // Trigger the upload logic we added previously
+
+                                        // Visual highlight
+                                        document.querySelectorAll('.thumb-item').forEach(t => t.style.borderColor = 'rgba(255,255,255,0.1)');
+                                        thumb.style.borderColor = 'var(--color-accent)';
+                                    };
+
+                                    grid.appendChild(thumb);
+                                });
+
+                                document.getElementById('reset-images').addEventListener('click', () => {
+                                    if (confirm('This will delete all custom images you have uploaded to make space. Continue?')) {
+                                        const themeSuffix = body.getAttribute('data-theme') || 'light';
+                                        Object.keys(localStorage).forEach(key => {
+                                            if (key.includes(`edit-img-${window.location.pathname}`)) {
+                                                localStorage.removeItem(key);
+                                            }
+                                        });
+                                        location.reload();
+                                    }
+                                });
+                            } else if (target === 'spacing') {
+                                content.innerHTML = `
+                                    <div class="control-group">
+                                        <label>Element Offset</label>
+                                        <div style="display: flex; gap: 10px;">
+                                            <input type="number" id="offset-x" placeholder="X" style="width: 50%;">
+                                            <input type="number" id="offset-y" placeholder="Y" style="width: 50%;">
+                                        </div>
+                                    </div>
+                                    <div class="control-group">
+                                        <label>Section Spacing</label>
+                                        <span>Padding</span>
+                                        <input type="range" id="section-padding" min="0" max="200" value="80">
+                                        <span>Margin</span>
+                                        <input type="range" id="section-margin" min="0" max="100" value="0">
+                                    </div>
+                                `;
+                                initSpacingPickers();
+                            }
+                        });
+                    });
+
+                    const closeAction = () => {
+                        window.location.hash = '';
+                        activateDesignMode();
+                    };
+
+                    document.getElementById('close-design').addEventListener('click', closeAction);
+                    document.getElementById('save-design').addEventListener('click', closeAction);
+
+                    document.getElementById('reset-design').addEventListener('click', () => {
+                        if (confirm('Are you sure you want to reset all custom design changes?')) {
+                            localStorage.clear();
+                            window.location.reload();
+                        }
+                    });
+
+                    // Utility: RGB to Hex
+                    const rgbToHex = (rgb) => {
+                        if (!rgb || rgb.startsWith('rgba(0, 0, 0, 0)')) return '#000000';
+                        const vals = rgb.match(/\d+/g);
+                        if (!vals) return '#000000';
+                        return "#" + vals.slice(0, 3).map(x => {
+                            const hex = parseInt(x).toString(16);
+                            return hex.length === 1 ? "0" + hex : hex;
+                        }).join("");
+                    };
+
+                    // Color Picker Logic
+                    const root = document.documentElement;
+                    const pickers = {
+                        bg: { id: 'picker-bg', var: '--color-bg' },
+                        headerBg: { id: 'picker-header-bg', var: '--header-bg' },
+                        headerText: { id: 'picker-header-text', var: '--header-text' },
+                        heading: { id: 'picker-heading', var: '--text-heading' },
+                        body: { id: 'picker-body', var: '--text-body' },
+                        accent: { id: 'picker-accent', var: '--color-secondary' },
+                        heroOverlay: { id: 'picker-hero-overlay', var: '--hero-overlay-color' }
+                    };
+
+                    const sectionPickers = {
+                        drinks: 'picker-section-drinks',
+                        about: 'picker-section-about',
+                        reviews: 'picker-section-reviews',
+                        menu: 'picker-section-menu',
+                        contact: 'picker-section-contact'
+                    };
+
+                    const initColorPickers = () => {
+                        const root = document.documentElement;
+                        const pickers = {
+                            bg: { id: 'picker-bg', var: '--color-bg' },
+                            headerBg: { id: 'picker-header-bg', var: '--header-bg' },
+                            headerText: { id: 'picker-header-text', var: '--header-text' },
+                            heading: { id: 'picker-heading', var: '--text-heading' },
+                            body: { id: 'picker-body', var: '--text-body' },
+                            accent: { id: 'picker-accent', var: '--color-secondary' },
+                            heroOverlay: { id: 'picker-hero-overlay', var: '--hero-overlay-color' },
+                            sectionHover: { id: 'picker-section-hover', var: '--section-hover-custom' }
+                        };
+
+                        const sliders = {
+                            hoverOpacity: { id: 'slider-hover-opacity', var: '--section-hover-opacity', label: 'label-hover-opacity', factor: 0.01 }
+                        };
+
+                        Object.values(pickers).forEach(p => {
+                            const picker = document.getElementById(p.id);
+                            if (!picker) return;
+                            const themeSuffix = body.getAttribute('data-theme') || 'light';
+                            const savedStyle = localStorage.getItem(`bespoke-style-${p.var}-${themeSuffix}`);
+                            if (savedStyle) picker.value = savedStyle;
+                            else {
+                                const currentVal = getComputedStyle(root).getPropertyValue(p.var).trim();
+                                if (currentVal.startsWith('#')) picker.value = currentVal;
+                            }
+
+                            picker.addEventListener('input', (e) => {
+                                const color = e.target.value;
+                                root.style.setProperty(p.var, color);
+                                const currentTheme = body.getAttribute('data-theme') || 'light';
+                                localStorage.setItem(`bespoke-style-${p.var}-${currentTheme}`, color);
+                                if (p.var === '--color-bg') root.style.setProperty('--bg-color', color);
+                                if (p.var === '--color-secondary') root.style.setProperty('--color-accent', color);
+                            });
+                        });
+
+                        Object.values(sliders).forEach(s => {
+                            const slider = document.getElementById(s.id);
+                            const label = document.getElementById(s.label);
+                            if (!slider) return;
+
+                            const themeSuffix = body.getAttribute('data-theme') || 'light';
+                            const saved = localStorage.getItem(`bespoke-style-${s.var}-${themeSuffix}`);
+                            if (saved) {
+                                slider.value = saved * (1 / s.factor);
+                                if (label) label.textContent = Math.round(saved * 100) + '%';
+                            }
+
+                            slider.addEventListener('input', (e) => {
+                                const val = e.target.value * s.factor;
+                                root.style.setProperty(s.var, val);
+                                if (label) label.textContent = e.target.value + '%';
+                                const currentTheme = body.getAttribute('data-theme') || 'light';
+                                localStorage.setItem(`bespoke-style-${s.var}-${currentTheme}`, val);
+                            });
+                        });
+                    };
+
+                    const initSpacingPickers = () => {
+                        const ox = document.getElementById('offset-x');
+                        const oy = document.getElementById('offset-y');
+                        const sp = document.getElementById('section-padding');
+                        const sm = document.getElementById('section-margin');
+
+                        if (ox && currentFocusedElement) {
+                            ox.value = parseInt(currentFocusedElement.style.marginLeft) || 0;
+                            ox.addEventListener('input', (e) => {
+                                currentFocusedElement.style.marginLeft = e.target.value + 'px';
+                            });
+                        }
+                        if (oy && currentFocusedElement) {
+                            oy.value = parseInt(currentFocusedElement.style.marginTop) || 0;
+                            oy.addEventListener('input', (e) => {
+                                currentFocusedElement.style.marginTop = e.target.value + 'px';
+                            });
+                        }
+                        if (sp && currentFocusedSection) {
+                            sp.addEventListener('input', (e) => {
+                                currentFocusedSection.style.paddingTop = e.target.value + 'px';
+                                currentFocusedSection.style.paddingBottom = e.target.value + 'px';
+                            });
+                        }
+                    };
+
+                    const initSectionPickers = () => {
+                        const sectionPickers = {
+                            about: 'picker-section-about',
+                            menu: 'picker-section-menu',
+                            contact: 'picker-section-contact'
+                        };
+
+                        Object.keys(sectionPickers).forEach(id => {
+                            const picker = document.getElementById(sectionPickers[id]);
+                            const section = document.getElementById(id);
+                            if (!picker || !section) return;
+
+                            const themeSuffix = body.getAttribute('data-theme') || 'light';
+                            const sectionKey = `edit-section-bg-${window.location.pathname}-${id}-${themeSuffix}`;
+                            const saved = localStorage.getItem(sectionKey);
+                            if (saved) {
+                                picker.value = saved;
+                                section.style.backgroundColor = saved;
+                            } else {
+                                const currentBg = window.getComputedStyle(section).backgroundColor;
+                                if (currentBg && !currentBg.startsWith('rgba(0, 0, 0, 0)')) {
+                                    picker.value = rgbToHex(currentBg);
+                                }
+                            }
+
+                            picker.addEventListener('input', (e) => {
+                                const color = e.target.value;
+                                section.style.backgroundColor = color;
+                                const currentTheme = body.getAttribute('data-theme') || 'light';
+                                localStorage.setItem(`edit-section-bg-${window.location.pathname}-${id}-${currentTheme}`, color);
+                            });
+                        });
+                    };
+
+                    initSectionPickers();
+                    initColorPickers();
+
+                    // (The rest of the logic remains)
+
+                    // Enable text editing logic
+                    const editableTextSelector = 'h1, h2, h3, h4, p, span, strong, .logo-part, .main-nav a, .btn, .line, .line-alt';
+                    const allPossible = document.querySelectorAll(editableTextSelector);
+                    // Filter to only make "leaf" elements editable to avoid overwriting structure
+                    const editableText = Array.from(allPossible).filter(el => {
+                        return !Array.from(el.children).some(child => child.matches(editableTextSelector));
+                    });
+
+                    const selectedTextGroup = document.getElementById('selected-text-group');
+                    const selectedPicker = document.getElementById('picker-selected-text');
+                    const selectedHoverPicker = document.getElementById('picker-selected-hover');
+                    const sectionBgPicker = document.getElementById('picker-section-bg');
+                    const sectionHoverLocalPicker = document.getElementById('picker-section-hover-local');
+                    const sectionGlowSlider = document.getElementById('slider-section-glow');
+                    const sectionGlowLabel = document.getElementById('label-section-glow');
+                    const itemSectionHover = document.getElementById('item-section-hover');
+                    const sectionGlowGroup = document.getElementById('section-glow-adjustment');
+                    let currentFocusedElement = null;
+                    let currentFocusedSection = null;
+
+                    editableText.forEach((el, index) => {
+                        el.contentEditable = "true";
+                        el.style.pointerEvents = "auto";
+
+                        const showSaved = () => {
+                            let indicator = document.getElementById('save-status');
+                            if (!indicator) {
+                                indicator = document.createElement('div');
+                                indicator.id = 'save-status';
+                                indicator.style.cssText = 'position: fixed; top: 100px; right: 40px; color: var(--color-accent); font-weight: 800; font-size: 0.7rem; z-index: 10001; pointer-events: none; opacity: 0; transition: opacity 0.3s;';
+                                indicator.innerHTML = 'CHANGES SAVED ✓';
+                                document.body.appendChild(indicator);
+                            }
+                            indicator.style.opacity = '1';
+                            setTimeout(() => indicator.style.opacity = '0', 2000);
+                        };
+
+                        el.addEventListener('input', () => {
+                            const currentTheme = body.getAttribute('data-theme') || 'light';
+                            localStorage.setItem(`edit-content-${window.location.pathname}-${index}-${currentTheme}`, el.innerHTML);
+                            showSaved();
+                        });
+
+                        el.addEventListener('click', (e) => {
+                            if (!document.body.classList.contains('design-mode')) return;
+                            e.stopPropagation();
+                            if (el.tagName === 'A') e.preventDefault();
+
+                            el.focus();
+
+                            document.querySelectorAll('.editing-now').forEach(e => e.classList.remove('editing-now'));
+                            document.querySelectorAll('.editing-section').forEach(e => e.classList.remove('editing-section'));
+                            el.classList.add('editing-now');
+
+                            currentFocusedElement = el;
+                            selectedPicker.value = rgbToHex(window.getComputedStyle(el).color);
+                            const customHover = el.style.getPropertyValue('--custom-hover-color');
+                            selectedHoverPicker.value = customHover ? rgbToHex(customHover) : '#c48c31';
+
+                            currentFocusedSection = el.closest('section, header, footer');
+                            if (currentFocusedSection) {
+                                currentFocusedSection.classList.add('editing-section');
+                                sectionBgPicker.value = rgbToHex(window.getComputedStyle(currentFocusedSection).backgroundColor);
+                            }
+                            selectedTextGroup.style.display = 'flex';
+                            document.getElementById('item-selected-text').style.display = 'flex';
+                            document.getElementById('item-selected-hover').style.display = 'flex';
+                            itemSectionHover.style.display = 'none';
+                            sectionGlowGroup.style.display = 'none';
+                        });
+                    });
+
+                    // Direct Section Selection
+                    document.querySelectorAll('section, header, footer').forEach(sec => {
+                        sec.addEventListener('click', (e) => {
+                            if (!document.body.classList.contains('design-mode')) return;
+                            if (e.target.isContentEditable) return; // Let text editor handle it
+
+                            e.stopPropagation();
+                            document.querySelectorAll('.editing-now').forEach(e => e.classList.remove('editing-now'));
+                            document.querySelectorAll('.editing-section').forEach(e => e.classList.remove('editing-section'));
+
+                            sec.classList.add('editing-section');
+                            currentFocusedSection = sec;
+                            currentFocusedElement = null; // No text focused
+
+                            sectionBgPicker.value = rgbToHex(window.getComputedStyle(sec).backgroundColor);
+                            selectedTextGroup.style.display = 'flex';
+
+                            // Hide text-specific pickers, show section-specific ones
+                            document.getElementById('item-selected-text').style.display = 'none';
+                            document.getElementById('item-selected-hover').style.display = 'none';
+                            itemSectionHover.style.display = 'flex';
+                            sectionGlowGroup.style.display = 'flex';
+
+                            // Sync local hover color
+                            const localHover = sec.style.getPropertyValue('--section-hover-local');
+                            sectionHoverLocalPicker.value = localHover ? (localHover.startsWith('#') ? localHover : rgbToHex(localHover)) : '#bd8a37';
+
+                            // Sync local intensity
+                            const localGlow = sec.style.getPropertyValue('--section-glow-local');
+                            const glowVal = localGlow ? parseFloat(localGlow) * 100 : 15;
+                            sectionGlowSlider.value = glowVal;
+                            sectionGlowLabel.textContent = `${Math.round(glowVal)}%`;
+                        });
+                    });
+
+                    // Pickers for selected elements
+                    selectedPicker.addEventListener('input', (e) => {
+                        if (currentFocusedElement) {
+                            const color = e.target.value;
+                            // Use !important to override CSS !important rules
+                            currentFocusedElement.style.setProperty('color', color, 'important');
+
+                            // If it's an accent element with a gradient, we need to override the text fill color
+                            if (currentFocusedElement.classList.contains('accent') || currentFocusedElement.querySelector('.accent')) {
+                                currentFocusedElement.style.setProperty('-webkit-text-fill-color', 'currentColor', 'important');
+                                currentFocusedElement.style.setProperty('background', 'none', 'important');
+                            }
+
+                            const index = Array.from(document.querySelectorAll(editableTextSelector)).indexOf(currentFocusedElement);
+                            const currentTheme = body.getAttribute('data-theme') || 'light';
+                            localStorage.setItem(`edit-color-${window.location.pathname}-${index}-${currentTheme}`, color);
+                        }
+                    });
+
+                    selectedHoverPicker.addEventListener('input', (e) => {
+                        if (currentFocusedElement) {
+                            const color = e.target.value;
+                            currentFocusedElement.style.setProperty('--custom-hover-color', color);
+                            currentFocusedElement.setAttribute('data-custom-hover', 'true');
+                            const index = Array.from(editableText).indexOf(currentFocusedElement);
+                            const currentTheme = body.getAttribute('data-theme') || 'light';
+                            localStorage.setItem(`edit-hover-${window.location.pathname}-${index}-${currentTheme}`, color);
+                        }
+                    });
+
+                    sectionBgPicker.addEventListener('input', (e) => {
+                        if (currentFocusedSection) {
+                            const color = e.target.value;
+                            currentFocusedSection.style.backgroundColor = color;
+                            const currentTheme = body.getAttribute('data-theme') || 'light';
+                            const id = currentFocusedSection.id || (currentFocusedSection.tagName === 'HEADER' ? 'header' : currentFocusedSection.tagName === 'FOOTER' ? 'footer' : 'hero');
+                            const sectionKey = `edit-section-bg-${window.location.pathname}-${id}-${currentTheme}`;
+                            localStorage.setItem(sectionKey, color);
+                        }
+                    });
+
+                    sectionHoverLocalPicker.addEventListener('input', (e) => {
+                        if (currentFocusedSection) {
+                            const color = e.target.value;
+                            currentFocusedSection.style.setProperty('--section-hover-local', color);
+                            const id = currentFocusedSection.id || (currentFocusedSection.tagName === 'HEADER' ? 'header' : currentFocusedSection.tagName === 'FOOTER' ? 'footer' : 'hero');
+                            const currentTheme = body.getAttribute('data-theme') || 'light';
+                            const sectionKey = `edit-section-hover-${window.location.pathname}-${id}-${currentTheme}`;
+                            localStorage.setItem(sectionKey, color);
+                        }
+                    });
+
+                    sectionGlowSlider.addEventListener('input', (e) => {
+                        if (currentFocusedSection) {
+                            const opacity = e.target.value / 100;
+                            currentFocusedSection.style.setProperty('--section-glow-local', opacity);
+                            sectionGlowLabel.textContent = `${e.target.value}%`;
+                            const id = currentFocusedSection.id || (currentFocusedSection.tagName === 'HEADER' ? 'header' : currentFocusedSection.tagName === 'FOOTER' ? 'footer' : 'hero');
+                            const currentTheme = body.getAttribute('data-theme') || 'light';
+                            const sectionKey = `edit-section-glow-${window.location.pathname}-${id}-${currentTheme}`;
+                            localStorage.setItem(sectionKey, opacity);
+                        }
+                    });
+
+                    // Hide selected picker when clicking away
+                    document.addEventListener('mousedown', (e) => {
+                        if (!e.target.isContentEditable && !e.target.closest('.design-panel')) {
+                            if (selectedTextGroup) selectedTextGroup.style.display = 'none';
+                            currentFocusedElement = null;
+                        }
+                    });
+
+                    // Image Editing Logic
+                    const editableImages = document.querySelectorAll('img:not(.logo-img)');
+                    let fileInput = document.getElementById('design-file-input');
+                    if (!fileInput) {
+                        fileInput = document.createElement('input');
+                        fileInput.type = 'file';
+                        fileInput.id = 'design-file-input';
+                        fileInput.accept = 'image/*';
+                        fileInput.style.display = 'none';
+                        document.body.appendChild(fileInput);
+                    }
+
+                    editableImages.forEach((img, index) => {
+                        // Add class to the image itself for easier selection
+                        img.classList.add('img-editable');
+
+                        // We attach to parent if it's a container, otherwise to image
+                        const trigger = img.parentElement;
+                        if (trigger) {
+                            trigger.style.cursor = 'pointer';
+                            trigger.title = 'Click to swap image';
+
+                            const handleImgClick = (e) => {
+                                if (!document.body.classList.contains('design-mode')) return;
+                                e.preventDefault();
+                                e.stopPropagation();
+
+                                fileInput.onchange = (event) => {
+                                    const file = event.target.files[0];
+                                    if (file) {
+                                        if (file.size > 2 * 1024 * 1024) {
+                                            alert("Image is too large (max 2MB for browser storage). Please use a smaller file.");
+                                            return;
+                                        }
+
+                                        const reader = new FileReader();
+                                        reader.onload = (re) => {
+                                            const base64 = re.target.result;
+                                            img.src = base64;
+
+                                            const currentTheme = body.getAttribute('data-theme') || 'light';
+                                            const storageKey = `edit-img-${window.location.pathname}-${index}-${currentTheme}`;
+
+                                            try {
+                                                localStorage.setItem(storageKey, base64);
+                                                showSaved(); // Use the existing showSaved function
+                                            } catch (err) {
+                                                console.error("Storage error:", err);
+                                                alert("Could not save image: Storage limit reached. Try a smaller image.");
+                                            }
+                                        };
+                                        reader.readAsDataURL(file);
+                                    }
+                                };
+                                fileInput.click();
+                            };
+
+                            trigger.addEventListener('click', handleImgClick);
+                        }
+                    });
+
+                    // Highlight Style
+                    if (!document.getElementById('edit-style-runtime')) {
+                        const s = document.createElement('style');
+                        s.id = 'edit-style-runtime';
+                        s.innerHTML = `
+                            .editing-now { outline: 2px solid var(--color-secondary) !important; outline-offset: 4px; border-radius: 4px; }
+                            .editing-section { outline: 3px solid var(--color-accent) !important; outline-offset: -3px; }
+                            .img-editable:hover { outline: 2px dashed var(--color-accent); outline-offset: 2px; }
+                            [data-custom-hover]:hover { color: var(--custom-hover-color) !important; }
+                        `;
+                        document.head.appendChild(s);
+                    }
+                }
+            } else {
+                // DEACTIVATION LOGIC
+                document.body.classList.remove('design-mode');
+                const indicator = document.querySelector('.edit-mode-indicator');
+                if (indicator) indicator.remove();
+                const panel = document.querySelector('.design-panel');
+                if (panel) panel.remove();
+                document.querySelectorAll('[contenteditable="true"]').forEach(el => el.contentEditable = "false");
+                document.querySelectorAll('.img-editable, .editing-now').forEach(el => {
+                    el.classList.remove('img-editable');
+                    el.classList.remove('editing-now');
+                });
+                const runtimeStyle = document.getElementById('edit-style-runtime');
+                if (runtimeStyle) runtimeStyle.remove();
+                if (typeof initOverrides === 'function') initOverrides();
+                if (window.location.hash === '#edit') {
+                    history.pushState("", document.title, window.location.pathname + window.location.search);
+                }
+            }
+        };
+
+        // Listen for hash changes (clicking the footer link)
+        window.addEventListener('hashchange', activateDesignMode);
+
+        // Keyboard Shortcut for Design Mode: Shift + D
+        window.addEventListener('keydown', (e) => {
+            if (e.shiftKey && e.key === 'D') {
+                e.preventDefault();
+                if (window.location.hash === '#edit') {
+                    window.location.hash = '';
+                } else {
+                    window.location.hash = '#edit';
+                }
+            }
+        });
+
+        // Run on initial load
+        activateDesignMode();
+
+        // Initial loading of overrides (even if not in edit mode)
+        const initOverrides = () => {
+            const root = document.documentElement;
+            const themeSuffix = body.getAttribute('data-theme') || 'light';
+            const styleVars = ['--color-bg', '--header-bg', '--header-text', '--hero-overlay-color', '--text-heading', '--text-body', '--color-secondary', '--section-hover-custom', '--section-hover-opacity'];
+
+            // Reset existing inline styles to allow theme defaults to show before overrides
+            root.removeAttribute('style');
+            document.querySelectorAll('section, h1, h2, h3, p, .logo-part, .main-nav a, .btn, .line, .line-alt').forEach(el => {
+                el.style.backgroundColor = "";
+                el.style.color = "";
+                el.style.removeProperty('--custom-hover-color');
+                el.removeAttribute('data-custom-hover');
+            });
+
+            styleVars.forEach(v => {
+                const saved = localStorage.getItem(`bespoke-style-${v}-${themeSuffix}`);
+                if (saved) {
+                    root.style.setProperty(v, saved);
+                    if (v === '--color-bg') root.style.setProperty('--bg-color', saved);
+                    if (v === '--color-secondary') root.style.setProperty('--color-accent', saved);
+                }
+            });
+
+            const editableTextSelector = 'h1, h2, h3, h4, p, span, strong, .logo-part, .main-nav a, .btn, .line, .line-alt';
+            const allPossible = document.querySelectorAll(editableTextSelector);
+            const editableText = Array.from(allPossible).filter(el => {
+                return !Array.from(el.children).some(child => child.matches(editableTextSelector));
+            });
+
+            editableText.forEach((el, index) => {
+                const colorKey = `edit-color-${window.location.pathname}-${index}-${themeSuffix}`;
+                const hoverKey = `edit-hover-${window.location.pathname}-${index}-${themeSuffix}`;
+                const contentKey = `edit-content-${window.location.pathname}-${index}-${themeSuffix}`;
+
+                const savedColor = localStorage.getItem(colorKey);
+                if (savedColor) {
+                    el.style.setProperty('color', savedColor, 'important');
+                    if (el.classList.contains('accent') || el.querySelector('.accent')) {
+                        el.style.setProperty('-webkit-text-fill-color', 'currentColor', 'important');
+                        el.style.setProperty('background', 'none', 'important');
+                    }
+                }
+
+                const savedHover = localStorage.getItem(hoverKey);
+                if (savedHover) {
+                    el.style.setProperty('--custom-hover-color', savedHover);
+                    el.setAttribute('data-custom-hover', 'true');
+                }
+
+                const savedContent = localStorage.getItem(contentKey);
+                if (savedContent) el.innerHTML = savedContent;
+            });
+
+            // Load section customizations (BG, Hover, Glow)
+            document.querySelectorAll('section, header, footer').forEach(section => {
+                const id = section.id || (section.tagName === 'HEADER' ? 'header' : section.tagName === 'FOOTER' ? 'footer' : 'hero');
+                const bgKey = `edit-section-bg-${window.location.pathname}-${id}-${themeSuffix}`;
+                const hoverKey = `edit-section-hover-${window.location.pathname}-${id}-${themeSuffix}`;
+                const glowKey = `edit-section-glow-${window.location.pathname}-${id}-${themeSuffix}`;
+
+                const savedBg = localStorage.getItem(bgKey);
+                if (savedBg) section.style.backgroundColor = savedBg;
+
+                const savedHover = localStorage.getItem(hoverKey);
+                if (savedHover) section.style.setProperty('--section-hover-local', savedHover);
+
+                const savedGlow = localStorage.getItem(glowKey);
+                if (savedGlow) section.style.setProperty('--section-glow-local', savedGlow);
+            });
+
+            // Load theme-isolated images
+            document.querySelectorAll('img:not(.logo-img)').forEach((img, index) => {
+                const storageKey = `edit-img-${window.location.pathname}-${index}-${themeSuffix}`;
+                const savedImg = localStorage.getItem(storageKey);
+                if (savedImg) img.src = savedImg;
+            });
+        };
+        initOverrides();
+
+        // Premium Custom Cursor Implementation
+        const initCursor = () => {
+            if (document.querySelector('.custom-cursor')) return;
+            const cursor = document.createElement('div');
+            cursor.className = 'custom-cursor';
+            document.body.appendChild(cursor);
+
+            window.addEventListener('mousemove', (e) => {
+                cursor.style.left = e.clientX + 'px';
+                cursor.style.top = e.clientY + 'px';
+            });
+
+            const addHover = () => cursor.classList.add('hover');
+            const removeHover = () => cursor.classList.remove('hover');
+
+            const updateHoverListeners = () => {
+                const targets = document.querySelectorAll('a, button, .btn, .img-editable, .menu-tab, [contenteditable="true"]');
+                targets.forEach(t => {
+                    t.addEventListener('mouseenter', addHover);
+                    t.addEventListener('mouseleave', removeHover);
+                });
+            };
+
+            updateHoverListeners();
+            // Periodically update highlights for dynamically added elements in Design Mode
+            setInterval(updateHoverListeners, 2000);
+        };
+        initCursor();
+
+        // Simple Tab Logic
+        document.querySelectorAll('.menu-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
